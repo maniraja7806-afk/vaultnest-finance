@@ -1,0 +1,25 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+dist-ssr/
+*.local
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+
+# Rust / Tauri Build Artifacts
+src-tauri/target/
+src-tauri/gen/
+
+# Local SQLite databases & attachments
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+
+# Logs & Editor files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
